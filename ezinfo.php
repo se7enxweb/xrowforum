@@ -26,7 +26,7 @@ class xrowforumInfo
     public static function info()
     {
         return array( 'Name' => 'xrowForum',
-                      'Version' => '1.0.0',
+                      'Version' => '1.0.1',
                       'Copyright' => 'Copyright (C) 2010 - 2011 xrow GmbH, Copyright (C) 1998 - 2026 7x',
                       'License' => 'GNU General Public License v2.0',
                       'Info_url' => 'https://github.com/se7enxweb/xrowforum'
