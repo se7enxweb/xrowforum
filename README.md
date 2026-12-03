@@ -355,3 +355,5 @@ eZ Publish 4.2 to 4.5, the PHP content management system that its creator discon
 years; the private message module followed in 2011. It includes the birthday datatype by Georg W. Franz,
 the BB code template operator by Vathanan Kumarathurai (based on PEAR's HTML_BBCodeParser by Stijn de
 Reede) and Shadowbox. 7x maintains it for Exponential.
+
+**Official status:** Officially Approved for Exponential 6.

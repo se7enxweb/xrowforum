@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>xrowForum</name>
-        <version>1.0.1</version>
+        <version>1.0.2</version>
+        <status>approved</status>
         <copyright>Copyright (C) 2010 - 2011 xrow GmbH, Copyright (C) 1998 - 2026 7x</copyright>
         <license>GNU General Public License v2.0</license>
         <info_url>https://github.com/se7enxweb/xrowforum</info_url>
